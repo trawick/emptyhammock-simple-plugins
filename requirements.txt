@@ -1,2 +1,2 @@
-django-cms==3.11.5
+django-cms==5.0.9
 flake8
